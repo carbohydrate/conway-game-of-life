@@ -35,7 +35,7 @@ const calcNeighbors = (input: number[][], i: number, j: number) => {
     const rowBefore3Cell = rowBefore[j + 1] ?? 0;
 
     const curRow1Cell = curRow[j - 1] ?? 0;
-    // const rowBefore2Cell = rowBefore[j]; // this is the current cell
+    // const curRow2Cell = curRow[j]; // this is the current cell
     const curRow3Cell = curRow[j + 1] ?? 0;
 
     const nextRow1Cell = nextRow[j - 1] ?? 0;
